@@ -1,0 +1,15 @@
+# Virtual environment (each student creates their own; never upload it)
+.venv/
+venv/
+
+# Python cache files (made automatically when code runs)
+__pycache__/
+*.pyc
+
+# Editor / OS junk
+.DS_Store
+Thumbs.db
+.idea/
+
+# Secrets (never upload passwords or API keys)
+.env
