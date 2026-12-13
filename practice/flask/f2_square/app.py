@@ -20,7 +20,9 @@ app = Flask(__name__)
 def home():
     return "<h1>Home</h1><a href='/square/7'>Square of 7</a>"
 
-
+@app.route("/square/<int:n>")
+def square(n):
+    return f"<h1>{n} × {n} = {n*n}</h1><a href='/'>Home</a>"
 # TODO 1: add a route for URLs like /square/7
 #   Hint: a route with a variable part looks like @app.route("/hello/<name>").
 #         Use <int:n> instead of <name>: the int: turns the URL text into a number.
