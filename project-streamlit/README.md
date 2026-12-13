@@ -1,28 +1,53 @@
-# 🚀 Project Name
+# 💗 FitPulse Wellness Dashboard
 
-> **One sentence:** what does it do, and who is it for?
+**One sentence:** A personalised Streamlit dashboard that turns height and weight into a BMI snapshot and practical wellness plan.
 
-**Tool:** Streamlit · **Made by:** Your Name (Register No.) · **Event:** Buildathon 2
+**Tool:** Streamlit
 
-## ✨ Features
-- Feature 1
-- Feature 2
-- Feature 3
+**Made by:** Selvakumar (711726UEC232)
 
-## ▶️ How to run
-```powershell
-# Install the library this project needs
-pip install -r requirements.txt
+**Event:** Buildathon 2
 
-# Start the app (opens in the browser)
-streamlit run app.py
+## Features
+
+- Personal details and fitness goal selection
+- Centimetres or feet-and-inches height input
+- Kilograms or pounds weight input
+- BMI status and healthy-weight range
+- Suggested activity, hydration and meal guidance
+- Personalised 7-day starting plan
+- BMI comparison chart
+- Session history with reset control
+
+## Project structure
+
+```text
+project-streamlit/
+├── app.py
+├── requirements.txt
+└── README.md
 ```
 
-## 📸 Screenshot
-![screenshot](screenshot.png)
+## Run locally
 
-## 🧠 What I learned
-- ...
+```powershell
+cd C:\Users\selvam\Desktop\projects\buildathon2-selvakumar-711726uec232\project-streamlit
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
+```
 
-## 🔮 What I'd add next
-- ...
+Open `http://localhost:8501`.
+
+## What I learned
+
+- Building and styling a web app with Streamlit
+- Using Python calculations and conditional logic
+- Keeping data in `st.session_state`
+- Validating user input
+- Organizing a small project for submission
+
+## What I'd add next
+
+- Save calculation history permanently
+- Add age and gender-specific BMI ranges
+- Add a BMI trend chart
